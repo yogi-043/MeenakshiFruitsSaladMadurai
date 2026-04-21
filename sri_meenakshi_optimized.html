@@ -1,0 +1,2434 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Meenakshi Fruits Salad | Madurai • Since 2012 — South Tamil Nadu's Premier Wedding Stall</title>
+<meta name="description" content="Sri Meenakshi Fruits Salad - Madurai's most trusted marriage function stall since 2012. 1500+ events, 3 Lakh+ guests. Book now for your wedding across South Tamil Nadu.">
+<meta name="theme-color" content="#E8820A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;700;900&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   DESIGN TOKENS
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+:root{
+  --bg:   #FFF8F0;
+  --bg1:  #FEF0E3;
+  --bg2:  #F7E4CE;
+  --bg3:  #F0D5B8;
+  --card: #FFFFFF;
+
+  --txt:  #1A0800;
+  --txt2: #3D1A08;
+  --muted:#7A5538;
+  --lite: #B09278;
+
+  --saf:  #E8820A;   /* saffron — primary */
+  --saf1: #F5A020;
+  --saf2: #FDD278;
+  --saf3: #FEF0CC;
+
+  --mar:  #8B1520;   /* maroon — accent */
+  --mar1: #B02030;
+  --mar2: #D94050;
+
+  --gold: #B8870A;
+  --gold1:#D4A510;
+  --gold2:#EDD060;
+
+  --grn:  #1A4731;   /* fresh green touch */
+
+  --bdr:  rgba(160,80,20,.12);
+  --bdr2: rgba(160,80,20,.25);
+
+  --sh-sm: 0 2px 12px rgba(26,8,0,.07);
+  --sh-md: 0 8px 32px rgba(26,8,0,.10);
+  --sh-lg: 0 20px 60px rgba(26,8,0,.14);
+  --sh-xl: 0 32px 80px rgba(26,8,0,.18);
+
+  --ease: cubic-bezier(.16,1,.3,1);
+  --ease2:cubic-bezier(.34,1.56,.64,1);
+
+  --r-sm: 12px;
+  --r-md: 20px;
+  --r-lg: 28px;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   RESET
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+*,::before,::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'Plus Jakarta Sans',sans-serif;
+  background:var(--bg);color:var(--txt);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button{border:none;background:none;font-family:inherit;cursor:pointer}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg1)}
+::-webkit-scrollbar-thumb{background:var(--saf);border-radius:3px}
+::selection{background:var(--saf2);color:var(--txt)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SCROLL PROGRESS
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#spbar{
+  position:fixed;top:0;left:0;z-index:9999;
+  height:3px;width:0;
+  background:linear-gradient(90deg,var(--mar),var(--saf),var(--gold1));
+  transition:width .1s;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   PRELOADER
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#preloader{
+  position:fixed;inset:0;z-index:99999;
+  background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+  transition:opacity .6s var(--ease),visibility .6s;
+}
+#preloader.done{opacity:0;visibility:hidden;pointer-events:none}
+.pre-logo-ring{
+  width:88px;height:88px;border-radius:50%;
+  border:2px solid var(--bdr2);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+  animation:pre-spin 4s linear infinite;
+  background:var(--saf3);
+}
+.pre-logo-ring::before{
+  content:'';position:absolute;inset:-6px;border-radius:50%;
+  border:1.5px dashed rgba(184,135,10,.3);
+}
+.pre-brand{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;color:var(--txt);letter-spacing:.5px;text-align:center}
+.pre-ta{font-family:'Noto Serif Tamil',serif;font-size:.78rem;color:var(--saf);letter-spacing:2px;margin-top:2px}
+.pre-progress{width:180px;height:2px;background:var(--bg2);border-radius:2px;overflow:hidden;margin-top:4px}
+.pre-fill{height:100%;width:0;background:linear-gradient(90deg,var(--mar),var(--saf));border-radius:2px;animation:pre-load 1.8s var(--ease) forwards}
+@keyframes pre-spin{to{transform:rotate(360deg)}}
+@keyframes pre-load{to{width:100%}}
+body{opacity:0;animation:body-in .5s var(--ease) 2s forwards}
+@keyframes body-in{to{opacity:1}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   TOAST
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.toast{
+  position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);
+  z-index:9998;background:var(--txt);color:#fff;
+  padding:12px 24px;border-radius:50px;font-size:.82rem;font-weight:600;
+  opacity:0;transition:all .4s var(--ease);pointer-events:none;white-space:nowrap;
+  box-shadow:var(--sh-lg);
+}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FLOATING ACTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.wa-fab{
+  position:fixed;bottom:92px;right:22px;z-index:997;
+  width:52px;height:52px;border-radius:50%;
+  background:#25D366;
+  display:flex;align-items:center;justify-content:center;font-size:1.45rem;
+  box-shadow:0 6px 24px rgba(37,211,102,.35);
+  transition:all .3s var(--ease2);
+}
+.wa-fab:hover{transform:scale(1.1) translateY(-2px)}
+.call-fab{
+  position:fixed;bottom:28px;right:22px;z-index:997;
+  display:flex;align-items:center;gap:8px;
+  background:var(--mar);color:#fff;
+  padding:12px 18px 12px 14px;border-radius:50px;
+  font-size:.78rem;font-weight:700;
+  box-shadow:0 6px 20px rgba(139,21,32,.35);
+  transition:all .3s var(--ease);
+}
+.call-fab:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(139,21,32,.45)}
+.clbl{display:none}
+@media(min-width:480px){.clbl{display:inline}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   STICKY BOOKING BAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#sticky-book{
+  position:fixed;bottom:0;left:0;right:0;z-index:996;
+  background:var(--card);
+  border-top:1px solid var(--bdr2);
+  box-shadow:0 -4px 24px rgba(26,8,0,.08);
+  padding:10px 24px;
+  display:flex;align-items:center;gap:14px;
+  transform:translateY(100%);
+  transition:transform .5s var(--ease);
+}
+#sticky-book.show{transform:translateY(0)}
+#sticky-book p{font-size:.75rem;color:var(--muted);flex:1;line-height:1.4}
+#sticky-book strong{font-family:'Cormorant Garamond',serif;font-size:.92rem;color:var(--txt);display:block}
+.sticky-phone{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:700;color:var(--saf);white-space:nowrap;display:flex;align-items:center;gap:6px}
+.sticky-book-btn{
+  padding:9px 20px;border-radius:50px;font-size:.78rem;font-weight:700;
+  background:var(--mar);color:#fff;white-space:nowrap;flex-shrink:0;
+  box-shadow:0 4px 16px rgba(139,21,32,.3);
+  transition:all .3s var(--ease);
+}
+.sticky-book-btn:hover{background:var(--mar1);transform:translateY(-2px)}
+.sticky-close{color:var(--lite);font-size:1.1rem;padding:4px 6px;flex-shrink:0;cursor:pointer;transition:color .3s}
+.sticky-close:hover{color:var(--txt)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SOCIAL PROOF TOAST
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#sp-toast{
+  position:fixed;bottom:88px;left:18px;z-index:995;
+  display:flex;align-items:center;gap:12px;
+  background:var(--card);
+  border:1px solid var(--bdr2);border-radius:var(--r-md);
+  padding:12px 16px;
+  box-shadow:var(--sh-md);
+  max-width:280px;
+  transform:translateX(-120%);transition:transform .5s var(--ease);
+}
+#sp-toast.show{transform:translateX(0)}
+.sp-av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--saf),var(--mar));display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.sp-txt strong{display:block;font-size:.78rem;font-weight:700;color:var(--txt)}
+.sp-txt span{font-size:.68rem;color:var(--muted)}
+.sp-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;flex-shrink:0;box-shadow:0 0 8px rgba(34,197,94,.5);animation:blink 2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HEADER
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+header{
+  position:fixed;top:3px;left:0;right:0;z-index:990;
+  background:rgba(255,248,240,0);
+  border-bottom:1px solid transparent;
+  transition:all .4s var(--ease);
+}
+header.up{
+  background:rgba(255,248,240,.96);
+  border-bottom-color:var(--bdr);
+  box-shadow:var(--sh-sm);
+  backdrop-filter:blur(16px);
+}
+.hdr-inner{
+  max-width:1280px;margin:0 auto;
+  padding:16px 32px;
+  display:flex;align-items:center;gap:24px;
+}
+.logo-wrap{display:flex;align-items:center;gap:12px;cursor:pointer;flex-shrink:0}
+.logo-mark{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--saf3),var(--saf2));
+  border:1.5px solid var(--saf);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+  flex-shrink:0;
+}
+.logo-mark img{width:100%;height:100%;object-fit:cover}
+.logo-mark span{font-size:1.5rem}
+.logo-name{
+  font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;
+  color:var(--txt);line-height:1.1;
+}
+.logo-sub{font-size:.62rem;color:var(--saf);letter-spacing:.5px;margin-top:1px;font-weight:600}
+nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nl{
+  padding:7px 14px;border-radius:30px;font-size:.8rem;font-weight:600;
+  color:var(--muted);transition:all .25s;
+}
+.nl:hover{color:var(--txt);background:var(--bg2)}
+.nl.act{color:var(--saf)}
+.nav-book{
+  padding:9px 22px;border-radius:50px;font-size:.8rem;font-weight:700;
+  background:var(--mar);color:#fff;margin-left:6px;
+  box-shadow:0 4px 14px rgba(139,21,32,.25);
+  transition:all .3s var(--ease);
+}
+.nav-book:hover{background:var(--mar1);box-shadow:0 8px 22px rgba(139,21,32,.35);transform:translateY(-1px)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.ham span{display:block;width:22px;height:2px;background:var(--txt);border-radius:2px;transition:all .3s}
+
+/* Mobile Menu */
+.mob-menu{
+  display:none;position:fixed;top:0;left:0;right:0;z-index:988;
+  background:var(--card);
+  padding:80px 24px 32px;
+  border-bottom:1px solid var(--bdr);
+  box-shadow:var(--sh-lg);
+  transform:translateY(-100%);
+  transition:transform .45s var(--ease);
+}
+.mob-menu.open{transform:translateY(0)}
+.mob-menu a{
+  display:block;padding:14px 0;
+  border-bottom:1px solid var(--bdr);
+  font-size:1.05rem;font-weight:600;color:var(--txt);
+  transition:color .25s;
+}
+.mob-menu a:last-child{border-bottom:none;color:var(--mar);font-weight:700;padding-top:18px}
+.mob-menu a:hover{color:var(--saf)}
+
+@media(max-width:900px){
+  nav{display:none}
+  .ham{display:flex}
+  .hdr-inner{padding:14px 20px}
+}
+@media(max-width:900px){.mob-menu{display:block}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SECTION HELPERS
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.sec{padding:96px 0}
+.sec-inner{max-width:1280px;margin:0 auto;padding:0 32px}
+.sec-head{text-align:center;margin-bottom:64px}
+.sec-eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;
+  color:var(--saf);margin-bottom:14px;
+}
+.sec-eyebrow::before,.sec-eyebrow::after{
+  content:'';display:block;width:28px;height:1.5px;background:var(--saf);opacity:.6;
+}
+h2.sec-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,3rem);font-weight:700;
+  color:var(--txt);line-height:1.15;margin-bottom:16px;
+}
+h2.sec-title em{font-style:italic;color:var(--saf)}
+.sec-desc{font-size:.93rem;color:var(--muted);max-width:540px;margin:0 auto;line-height:1.7}
+.gold-rule{
+  width:48px;height:2px;margin:20px auto 0;
+  background:linear-gradient(90deg,var(--mar),var(--saf),var(--gold1));
+  border-radius:2px;
+}
+
+/* Scroll reveal */
+.sr{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.sr.in{opacity:1;transform:translateY(0)}
+.sd1{transition-delay:.1s}.sd2{transition-delay:.2s}.sd3{transition-delay:.3s}.sd4{transition-delay:.4s}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:14px 32px;border-radius:50px;font-size:.9rem;font-weight:700;
+  transition:all .35s var(--ease);position:relative;overflow:hidden;
+}
+.btn-red{background:var(--mar);color:#fff;box-shadow:0 6px 22px rgba(139,21,32,.3)}
+.btn-red:hover{background:var(--mar1);box-shadow:0 10px 30px rgba(139,21,32,.4);transform:translateY(-2px)}
+.btn-saf{background:var(--saf);color:#fff;box-shadow:0 6px 22px rgba(232,130,10,.3)}
+.btn-saf:hover{box-shadow:0 10px 30px rgba(232,130,10,.4);transform:translateY(-2px)}
+.btn-outline{
+  background:transparent;color:var(--txt);
+  border:1.5px solid var(--bdr2);
+}
+.btn-outline:hover{border-color:var(--saf);color:var(--saf);background:rgba(232,130,10,.05)}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HERO
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.hero{
+  min-height:100svh;
+  padding-top:90px;
+  background:var(--bg);
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+/* Big watermark */
+.hero::before{
+  content:'2012';
+  position:absolute;right:-2%;bottom:-4%;
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(120px,20vw,260px);font-weight:700;
+  color:transparent;
+  -webkit-text-stroke:1.5px rgba(160,80,20,.08);
+  line-height:1;pointer-events:none;z-index:0;
+  user-select:none;
+}
+/* Decorative saffron arc */
+.hero-arc{
+  position:absolute;right:-180px;top:50%;transform:translateY(-50%);
+  width:560px;height:560px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(232,130,10,.10) 0%,rgba(255,200,120,.06) 50%,transparent 70%);
+  pointer-events:none;z-index:0;
+}
+.hero-arc2{
+  position:absolute;left:-120px;bottom:-80px;
+  width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(139,21,32,.06) 0%,transparent 65%);
+  pointer-events:none;z-index:0;
+}
+
+/* Floating fruit items */
+.fx-item{
+  position:absolute;font-size:1.8rem;
+  animation:float-fx 8s ease-in-out infinite;
+  opacity:.5;pointer-events:none;z-index:1;user-select:none;
+}
+.fx-item:nth-child(1){top:18%;left:6%;animation-delay:0s;animation-duration:7s}
+.fx-item:nth-child(2){top:12%;right:12%;animation-delay:1.5s;animation-duration:9s}
+.fx-item:nth-child(3){bottom:28%;left:3%;animation-delay:.8s;animation-duration:8s}
+.fx-item:nth-child(4){bottom:22%;right:5%;animation-delay:2.2s;animation-duration:7.5s}
+.fx-item:nth-child(5){top:45%;left:2%;animation-delay:3s;animation-duration:10s}
+.fx-item:nth-child(6){top:55%;right:2%;animation-delay:.4s;animation-duration:8.5s}
+@keyframes float-fx{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-18px) rotate(8deg)}}
+
+.hero-inner{
+  max-width:1280px;margin:0 auto;padding:40px 32px 80px;
+  display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+  position:relative;z-index:2;width:100%;
+}
+
+/* Left content */
+.h-avail{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:30px;
+  background:rgba(26,71,49,.08);border:1px solid rgba(26,71,49,.2);
+  font-size:.7rem;font-weight:700;color:var(--grn);
+  margin-bottom:20px;
+}
+.avail-dot{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px rgba(34,197,94,.6);animation:blink 1.8s ease-in-out infinite}
+.h-eyebrow-line{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.h-eyebrow-line span{width:32px;height:1.5px;background:var(--saf);display:block}
+.h-eyebrow-txt{font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--saf)}
+
+h1.h-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3rem,5.5vw,5rem);
+  font-weight:700;line-height:1.05;
+  color:var(--txt);margin-bottom:10px;
+}
+h1.h-title em{font-style:italic;color:var(--saf)}
+.h-since{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;font-style:italic;color:var(--muted);
+  margin-bottom:14px;
+}
+.h-tamil{
+  font-family:'Noto Serif Tamil',serif;
+  font-size:.92rem;color:var(--mar);
+  margin-bottom:28px;
+}
+.h-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border:1px solid var(--bdr2);border-radius:var(--r-md);
+  background:var(--card);box-shadow:var(--sh-sm);
+  overflow:hidden;margin-bottom:32px;
+}
+.h-stat{
+  padding:16px 12px;text-align:center;
+  border-right:1px solid var(--bdr);
+}
+.h-stat:last-child{border-right:none}
+.h-stat-n{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.55rem;font-weight:700;color:var(--saf);
+  display:block;line-height:1;
+}
+.h-stat-l{font-size:.65rem;color:var(--muted);margin-top:4px;display:block;line-height:1.4;font-weight:600}
+.h-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{
+  padding:6px 14px;border-radius:30px;
+  border:1px solid var(--bdr2);
+  font-size:.73rem;font-weight:600;color:var(--txt2);
+  background:var(--card);
+  transition:all .25s;
+}
+.chip:hover{background:var(--saf);color:#fff;border-color:var(--saf)}
+.h-btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Right hero visual */
+.hero-right{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-frame{
+  position:relative;
+  width:420px;height:500px;max-width:100%;
+}
+.hero-frame-img{
+  width:100%;height:100%;border-radius:var(--r-lg);overflow:hidden;
+  background:linear-gradient(135deg,var(--bg2),var(--bg3));
+  border:1.5px solid var(--bdr2);box-shadow:var(--sh-xl);
+  display:flex;align-items:center;justify-content:center;
+  font-size:6rem;
+}
+.hero-frame-img img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;top:-16px;right:-16px;
+  width:96px;height:96px;border-radius:50%;
+  background:var(--mar);color:#fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(139,21,32,.4);
+  border:3px solid var(--bg);
+  animation:badge-spin 8s linear infinite;
+}
+.hb-num{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;line-height:1}
+.hb-lbl{font-size:.55rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;text-align:center;line-height:1.3;margin-top:2px}
+@keyframes badge-spin{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.hero-chip-float{
+  position:absolute;bottom:-16px;left:-16px;
+  background:var(--card);border:1px solid var(--bdr2);border-radius:var(--r-sm);
+  padding:12px 16px;box-shadow:var(--sh-md);
+  display:flex;align-items:center;gap:10px;
+}
+.hcf-ico{font-size:1.5rem}
+.hcf-txt strong{display:block;font-size:.82rem;font-weight:700;color:var(--txt)}
+.hcf-txt span{font-size:.67rem;color:var(--muted)}
+
+/* Scroll hint */
+.h-scroll-hint{
+  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  z-index:2;animation:rise .8s var(--ease) 2.5s both;
+}
+.h-scroll-hint span{font-size:.65rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--lite);font-weight:600}
+.h-scroll-arrow{
+  width:24px;height:24px;border-right:2px solid var(--saf);border-bottom:2px solid var(--saf);
+  transform:rotate(45deg);animation:bounce-arrow .9s ease-in-out infinite alternate;
+}
+@keyframes bounce-arrow{to{transform:rotate(45deg) translate(4px,4px)}}
+@keyframes rise{from{opacity:0;transform:translateX(-50%) translateY(12px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+
+@media(max-width:1000px){
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .hero-right{display:none}
+  .hero::before{display:none}
+  h1.h-title{font-size:clamp(2.4rem,7vw,4rem)}
+}
+@media(max-width:600px){
+  .h-stats{grid-template-columns:repeat(2,1fr)}
+  .h-stat:nth-child(2){border-right:none}
+  .h-stat:nth-child(3){border-right:1px solid var(--bdr);border-top:1px solid var(--bdr)}
+  .h-stat:nth-child(4){border-top:1px solid var(--bdr)}
+  .sec-inner{padding:0 18px}
+  .sec{padding:72px 0}
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   TRUST STRIP
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.trust-strip{
+  background:var(--txt);
+  padding:14px 0;overflow:hidden;position:relative;
+}
+.trust-strip::before,.trust-strip::after{
+  content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none;
+}
+.trust-strip::before{left:0;background:linear-gradient(90deg,var(--txt),transparent)}
+.trust-strip::after{right:0;background:linear-gradient(-90deg,var(--txt),transparent)}
+.trust-track{display:flex;gap:0;width:max-content;animation:trust-go 28s linear infinite}
+@keyframes trust-go{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.trust-item{
+  display:flex;align-items:center;gap:8px;
+  padding:0 28px;font-size:.74rem;font-weight:600;color:rgba(255,240,220,.7);
+  white-space:nowrap;border-right:1px solid rgba(255,255,255,.1);
+}
+.trust-item span{color:var(--saf1);font-size:1rem}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   MENU SECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#menu{background:var(--bg)}
+
+/* Category tabs */
+.menu-filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.mf-btn{
+  padding:8px 20px;border-radius:30px;font-size:.78rem;font-weight:600;
+  border:1.5px solid var(--bdr2);color:var(--muted);
+  background:transparent;transition:all .25s;cursor:pointer;
+}
+.mf-btn:hover,.mf-btn.act{background:var(--saf);color:#fff;border-color:var(--saf)}
+
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:24px;
+}
+
+.mcard{
+  background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-lg);
+  overflow:hidden;transition:all .4s var(--ease);
+  position:relative;
+}
+.mcard:hover{box-shadow:var(--sh-lg);transform:translateY(-6px);border-color:var(--saf)}
+.mcard-top{
+  height:200px;overflow:hidden;position:relative;
+  background:linear-gradient(135deg,var(--bg2),var(--bg3));
+  display:flex;align-items:center;justify-content:center;
+}
+.mcard-top img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.mcard:hover .mcard-top img{transform:scale(1.06)}
+/* Fallback emoji for missing images */
+.mcard-top-emoji{font-size:4.5rem;display:flex;align-items:center;justify-content:center;height:100%}
+.mbadge{
+  position:absolute;top:12px;left:12px;
+  padding:4px 12px;border-radius:30px;font-size:.66rem;font-weight:700;letter-spacing:.5px;
+}
+.mb-red{background:var(--mar);color:#fff}
+.mb-gold{background:var(--gold);color:#fff}
+.mb-green{background:var(--grn);color:#fff}
+.mb-purple{background:#5b21b6;color:#fff}
+.mcard-body{padding:20px}
+.mcard-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.35rem;font-weight:700;color:var(--txt);
+}
+.mcard-tamil{font-family:'Noto Serif Tamil',serif;font-size:.72rem;color:var(--saf);margin-top:2px;margin-bottom:10px}
+.mcard-desc{font-size:.8rem;color:var(--muted);line-height:1.65;margin-bottom:12px}
+.mcard-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  padding:3px 10px;border-radius:20px;font-size:.65rem;font-weight:600;
+  background:var(--saf3);color:var(--saf);border:1px solid rgba(232,130,10,.2);
+}
+
+/* Scroll hint for mobile */
+.menu-swipe-hint{display:none;text-align:center;font-size:.73rem;color:var(--lite);margin-bottom:16px}
+@media(max-width:600px){.menu-swipe-hint{display:block}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   STATS BAND
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.stats-band{
+  background:linear-gradient(135deg,var(--mar) 0%,#6B0F1A 100%);
+  padding:64px 0;position:relative;overflow:hidden;
+}
+.stats-band::before{
+  content:'';position:absolute;inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.stats-inner{max-width:1280px;margin:0 auto;padding:0 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.sstat{
+  text-align:center;padding:0 24px;
+  border-right:1px solid rgba(255,255,255,.12);position:relative;
+}
+.sstat:last-child{border-right:none}
+.sstat-icon{font-size:2rem;margin-bottom:10px;display:block}
+.sstat-n{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.5rem,4vw,3.5rem);font-weight:700;color:#fff;
+  display:block;line-height:1;
+}
+.sstat-l{font-size:.72rem;font-weight:600;color:rgba(255,220,180,.65);margin-top:6px;display:block;letter-spacing:.5px;text-transform:uppercase}
+@media(max-width:700px){
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:0}
+  .sstat:nth-child(2){border-right:none}
+  .sstat:nth-child(3){border-right:1px solid rgba(255,255,255,.12);border-top:1px solid rgba(255,255,255,.1);padding-top:28px;margin-top:28px}
+  .sstat:nth-child(4){border-right:none;border-top:1px solid rgba(255,255,255,.1);padding-top:28px;margin-top:28px}
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   ABOUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#about{background:var(--bg1);position:relative;overflow:hidden}
+#about::before{
+  content:'ஸ்ரீ';position:absolute;right:-2%;top:10%;
+  font-family:'Noto Serif Tamil',serif;
+  font-size:clamp(100px,16vw,200px);font-weight:900;
+  color:transparent;-webkit-text-stroke:1px rgba(160,80,20,.06);
+  pointer-events:none;user-select:none;
+}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
+.about-img-side{position:relative}
+.about-img-frame{
+  width:100%;aspect-ratio:3/4;border-radius:var(--r-lg);overflow:hidden;
+  background:linear-gradient(135deg,var(--bg2),var(--bg3));
+  box-shadow:var(--sh-xl);border:1px solid var(--bdr2);
+  display:flex;align-items:center;justify-content:center;
+}
+.about-img-frame img{width:100%;height:100%;object-fit:cover}
+.about-img-deco{
+  position:absolute;bottom:-18px;right:-18px;
+  background:var(--saf);border-radius:var(--r-md);
+  padding:18px 22px;box-shadow:var(--sh-md);
+  border:3px solid var(--bg1);
+}
+.about-img-deco .num{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:#fff;line-height:1}
+.about-img-deco .lbl{font-size:.62rem;font-weight:700;color:rgba(255,255,255,.8);letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+.about-img-deco2{
+  position:absolute;top:-18px;left:-18px;
+  background:var(--card);border:1.5px solid var(--bdr2);border-radius:var(--r-sm);
+  padding:12px 16px;box-shadow:var(--sh-md);
+}
+.about-img-deco2 span{font-size:1.4rem}
+.about-img-deco2 strong{display:block;font-size:.8rem;font-weight:700;color:var(--txt);margin-top:4px}
+.about-img-deco2 em{font-size:.65rem;color:var(--muted);font-style:normal}
+.about-text-side h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,3.5vw,2.8rem);font-weight:700;color:var(--txt);
+  margin-bottom:6px;line-height:1.15;
+}
+.about-text-side h2 em{color:var(--saf);font-style:italic}
+.about-ta{font-family:'Noto Serif Tamil',serif;color:var(--saf);font-size:.85rem;margin-bottom:20px}
+.about-stars{color:var(--saf1);font-size:1.1rem;letter-spacing:4px;margin-bottom:18px}
+.about-text{font-size:.9rem;color:var(--muted);line-height:1.8;margin-bottom:22px}
+.about-features{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.af-li{
+  display:flex;align-items:flex-start;gap:12px;
+  padding:12px 14px;border-radius:var(--r-sm);
+  border:1px solid var(--bdr);background:var(--card);
+  transition:all .3s;
+}
+.af-li:hover{border-color:var(--saf);box-shadow:var(--sh-sm)}
+.af-icon{
+  width:36px;height:36px;border-radius:10px;flex-shrink:0;
+  background:var(--saf3);display:flex;align-items:center;justify-content:center;font-size:1rem;
+}
+.af-li h5{font-size:.82rem;font-weight:700;color:var(--txt);margin-bottom:2px}
+.af-li p{font-size:.75rem;color:var(--muted);line-height:1.5}
+.about-districts{margin-bottom:28px}
+.about-districts h5{font-size:.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--saf);margin-bottom:12px}
+.districts-wrap{display:flex;flex-wrap:wrap;gap:8px}
+.district-pill{
+  padding:5px 14px;border-radius:20px;font-size:.72rem;font-weight:600;
+  border:1px solid var(--bdr2);color:var(--txt2);
+  background:var(--card);transition:all .25s;
+}
+.district-pill:hover{background:var(--saf);color:#fff;border-color:var(--saf)}
+.ams{display:flex;flex-direction:column;gap:10px}
+.am{
+  display:flex;align-items:center;gap:12px;
+  padding:10px 14px;border-radius:var(--r-sm);background:var(--card);border:1px solid var(--bdr);
+  transition:all .3s;
+}
+.am:hover{border-color:var(--saf)}
+.am-ico{font-size:1.2rem}
+.am-n{font-size:.8rem;font-weight:700;color:var(--txt)}
+.am-s{font-size:.68rem;color:var(--muted)}
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .about-img-side{display:none}
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   PROMISE BAND
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.promise-band{
+  background:var(--saf3);
+  border-top:1px solid rgba(232,130,10,.2);
+  border-bottom:1px solid rgba(232,130,10,.2);
+  padding:52px;text-align:center;
+}
+.promise-text{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;
+  color:var(--txt);margin-bottom:8px;
+}
+.promise-text em{font-style:italic;color:var(--saf)}
+.promise-ta{font-family:'Noto Serif Tamil',serif;font-size:1rem;color:var(--mar);margin-bottom:24px}
+.promise-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:20px}
+.promise-item{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 18px;border-radius:30px;
+  background:var(--card);border:1px solid var(--bdr2);box-shadow:var(--sh-sm);
+}
+.promise-item span.pi-en{font-size:.8rem;font-weight:600;color:var(--txt)}
+.promise-item span.pi-ta{font-family:'Noto Serif Tamil',serif;font-size:.65rem;color:var(--saf);display:block;margin-top:1px}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   JOURNEY TIMELINE
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#journey{background:var(--bg)}
+.timeline{
+  position:relative;max-width:760px;margin:0 auto;
+  padding-left:48px;
+}
+.timeline::before{
+  content:'';position:absolute;left:20px;top:0;bottom:0;width:2px;
+  background:linear-gradient(to bottom,transparent,var(--saf),var(--mar),transparent);
+}
+.tl-item{
+  position:relative;margin-bottom:44px;
+  opacity:0;transform:translateX(-16px);transition:opacity .6s var(--ease),transform .6s var(--ease);
+}
+.tl-item.in{opacity:1;transform:translateX(0)}
+.tl-dot{
+  position:absolute;left:-36px;top:6px;
+  width:16px;height:16px;border-radius:50%;
+  background:var(--saf);border:3px solid var(--bg);
+  box-shadow:0 0 0 3px var(--saf);
+  transition:all .3s;
+}
+.tl-item.in .tl-dot{box-shadow:0 0 0 3px var(--saf),0 0 18px rgba(232,130,10,.4)}
+.tl-year{
+  font-family:'Cormorant Garamond',serif;
+  font-size:.82rem;font-weight:700;color:var(--saf);
+  letter-spacing:2px;margin-bottom:6px;
+}
+.tl-card{
+  background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-md);
+  padding:22px 24px;transition:all .3s;
+}
+.tl-item.in .tl-card:hover{border-color:var(--saf);box-shadow:var(--sh-md)}
+.tl-title{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:700;color:var(--txt);margin-bottom:6px}
+.tl-desc{font-size:.82rem;color:var(--muted);line-height:1.7}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   GALLERY BENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#gallery{background:var(--bg1)}
+.bento{
+  display:grid;
+  grid-template-columns:2fr 1fr 1fr;
+  grid-template-rows:220px 220px;
+  gap:16px;
+}
+.b-item{
+  background:var(--bg2);
+  border:1px solid var(--bdr);border-radius:var(--r-md);overflow:hidden;
+  position:relative;cursor:pointer;transition:all .4s var(--ease);
+}
+.b-item:hover{border-color:var(--saf);box-shadow:var(--sh-lg);transform:scale(1.02);z-index:2}
+.b-item:nth-child(1){grid-row:span 2}
+.b-inner{
+  width:100%;height:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  padding:20px;
+}
+.b-emoji{font-size:3.2rem}
+.b-label{font-family:'Noto Serif Tamil',serif;font-size:.88rem;color:var(--saf);text-align:center;font-weight:700}
+.b-sub{font-size:.68rem;color:var(--muted);text-align:center}
+/* Gallery item overlay on hover */
+.b-item::after{
+  content:'🔍';
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) scale(0);
+  font-size:1.8rem;transition:transform .3s var(--ease2);
+  background:rgba(255,248,240,.9);width:54px;height:54px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+}
+.b-item:hover::after{transform:translate(-50%,-50%) scale(1)}
+@media(max-width:700px){
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .b-item:nth-child(1){grid-row:span 1}
+}
+
+/* Gallery items (actual g-items for lightbox) */
+.g-item{cursor:pointer}
+.gallery-more{text-align:center;margin-top:32px}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   HOW TO BOOK
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#booking{background:var(--bg)}
+.steps-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:24px;
+  position:relative;
+}
+.steps-grid::before{
+  content:'';position:absolute;top:40px;left:12.5%;right:12.5%;height:2px;
+  background:linear-gradient(90deg,var(--saf),var(--mar));
+  z-index:0;
+}
+.step-card{
+  background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-lg);
+  padding:28px 22px;text-align:center;
+  transition:all .4s var(--ease);position:relative;z-index:1;
+}
+.step-card:hover{box-shadow:var(--sh-lg);border-color:var(--saf);transform:translateY(-6px)}
+.step-num{
+  width:46px;height:46px;border-radius:50%;margin:0 auto 16px;
+  background:var(--saf);color:#fff;
+  font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 16px rgba(232,130,10,.35);
+  border:3px solid var(--bg);
+  outline:2px solid var(--saf);
+}
+.step-icon{font-size:1.8rem;display:block;margin-bottom:10px}
+.step-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--txt);margin-bottom:4px}
+.step-title-ta{font-family:'Noto Serif Tamil',serif;font-size:.65rem;color:var(--saf);margin-bottom:10px}
+.step-desc{font-size:.78rem;color:var(--muted);line-height:1.7}
+@media(max-width:800px){
+  .steps-grid{grid-template-columns:repeat(2,1fr)}
+  .steps-grid::before{display:none}
+}
+@media(max-width:480px){.steps-grid{grid-template-columns:1fr}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SERVICES / WHY US
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#services{background:var(--bg1)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc-card{
+  background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-lg);
+  padding:32px 24px;transition:all .4s var(--ease);
+  position:relative;overflow:hidden;
+}
+.svc-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--saf),var(--mar));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .4s var(--ease);
+}
+.svc-card:hover{box-shadow:var(--sh-lg);border-color:var(--saf);transform:translateY(-6px)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon-wrap{
+  width:60px;height:60px;border-radius:16px;
+  background:var(--saf3);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:18px;overflow:hidden;
+  transition:all .4s var(--ease2);
+}
+.svc-icon-wrap img{width:100%;height:100%;object-fit:cover}
+.svc-card:hover .svc-icon-wrap{background:var(--saf);transform:rotate(-5deg) scale(1.1)}
+.svc-card h3{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--txt);margin-bottom:8px}
+.svc-card p{font-size:.8rem;color:var(--muted);line-height:1.68}
+@media(max-width:800px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.svc-grid{grid-template-columns:1fr}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   TESTIMONIALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#testimonials{background:var(--bg)}
+.tc-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.tc{
+  background:var(--card);border:1px solid var(--bdr);border-radius:var(--r-lg);
+  padding:24px;transition:all .35s var(--ease);position:relative;
+}
+.tc:hover{box-shadow:var(--sh-lg);border-color:var(--saf);transform:translateY(-4px)}
+.tc-quote{
+  position:absolute;top:16px;right:18px;
+  font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;
+  color:rgba(232,130,10,.15);line-height:1;pointer-events:none;
+}
+.tc-stars{color:var(--saf1);letter-spacing:2px;font-size:.85rem;margin-bottom:10px}
+.tc-text{color:var(--muted);font-size:.81rem;line-height:1.72;font-style:italic;margin-bottom:16px;padding-right:24px}
+.tc-author{display:flex;align-items:center;gap:10px}
+.tc-av{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--saf),var(--mar));
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;
+}
+.tc-name{font-weight:700;color:var(--txt);font-size:.83rem}
+.tc-meta{font-size:.66rem;color:var(--lite);margin-top:2px}
+@media(max-width:900px){.tc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.tc-grid{grid-template-columns:1fr}}
+
+/* Marquee rows (still available for mobile) */
+.mq-row{overflow:hidden;margin-bottom:0;display:none}
+.mq-track{display:flex;gap:18px;width:max-content;animation:mq-go 38s linear infinite}
+.mq-track.rev{animation-direction:reverse}
+@keyframes mq-go{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CONTACT
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#contact{background:var(--bg1);position:relative;overflow:hidden}
+#contact::before{
+  content:'';position:absolute;bottom:0;right:0;
+  width:500px;height:500px;
+  background:radial-gradient(ellipse,rgba(232,130,10,.06) 0%,transparent 65%);
+  pointer-events:none;
+}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+.c-left h3{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--txt);margin-bottom:4px}
+.c-sub-ta{font-family:'Noto Serif Tamil',serif;color:var(--saf);font-size:.85rem;margin-bottom:24px}
+.c-item{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:14px 16px;border:1px solid var(--bdr);border-radius:var(--r-sm);
+  background:var(--card);margin-bottom:12px;
+  transition:all .3s;
+}
+.c-item:hover{border-color:var(--saf);transform:translateX(4px);box-shadow:var(--sh-sm)}
+.c-ico{
+  width:40px;height:40px;border-radius:12px;
+  background:var(--saf3);flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+}
+.c-info h4{color:var(--saf);font-size:.72rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:3px}
+.c-info p{color:var(--muted);font-size:.84rem;line-height:1.5}
+.c-info a{color:var(--mar);transition:color .3s}
+.c-info a:hover{color:var(--saf)}
+.c-call-cta{
+  margin-top:20px;display:flex;align-items:center;gap:16px;
+  background:var(--mar);color:#fff;
+  border-radius:var(--r-md);padding:20px 22px;
+  transition:all .35s var(--ease);
+  box-shadow:0 8px 28px rgba(139,21,32,.3);
+}
+.c-call-cta:hover{background:var(--mar1);transform:translateY(-2px);box-shadow:0 12px 36px rgba(139,21,32,.4)}
+.c-call-ico{font-size:2rem}
+.c-call-txt strong{display:block;color:#fff;font-size:1.4rem;font-weight:700;font-family:'Cormorant Garamond',serif}
+.c-call-txt span{font-size:.7rem;color:rgba(255,255,255,.75);letter-spacing:1px;text-transform:uppercase}
+/* Form */
+.form-card{
+  background:var(--card);border:1px solid var(--bdr2);border-radius:var(--r-lg);
+  padding:36px;box-shadow:var(--sh-md);
+}
+.form-card h3{
+  font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;
+  color:var(--txt);text-align:center;margin-bottom:24px;
+}
+.form-2col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg{margin-bottom:12px}
+.fg label{display:block;font-size:.7rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--saf);margin-bottom:5px}
+.fg input,.fg select,.fg textarea{
+  width:100%;
+  background:var(--bg);border:1.5px solid var(--bdr2);
+  border-radius:var(--r-sm);padding:11px 14px;
+  color:var(--txt);font-family:'Plus Jakarta Sans',sans-serif;font-size:.86rem;
+  outline:none;transition:all .3s;
+  -webkit-appearance:none;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--saf);background:var(--card);
+  box-shadow:0 0 0 3px rgba(232,130,10,.10);
+}
+.fg select option{background:var(--card)}
+.fg textarea{resize:vertical;min-height:80px}
+.fsub{
+  width:100%;padding:15px;
+  background:linear-gradient(135deg,var(--mar),var(--mar1));
+  color:#fff;border-radius:var(--r-sm);
+  font-size:.92rem;font-weight:700;letter-spacing:.3px;
+  transition:all .35s var(--ease);
+  box-shadow:0 6px 22px rgba(139,21,32,.3);
+  position:relative;overflow:hidden;
+}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(139,21,32,.42)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:40px}}
+@media(max-width:500px){.form-2col{grid-template-columns:1fr}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   LIGHTBOX
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+#lightbox{
+  position:fixed;inset:0;z-index:9990;
+  background:rgba(26,8,0,.93);
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:all .3s;
+}
+#lightbox.open{opacity:1;visibility:visible}
+#lightbox-img{max-width:88vw;max-height:88vh;border-radius:var(--r-md);border:2px solid var(--bdr2);box-shadow:var(--sh-xl)}
+#lightbox-close{position:absolute;top:18px;right:22px;font-size:2rem;color:rgba(255,255,255,.7);cursor:pointer;transition:color .25s}
+#lightbox-close:hover{color:#fff}
+#lightbox-prev,#lightbox-next{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:48px;height:48px;border-radius:50%;
+  background:rgba(255,248,240,.12);border:1px solid rgba(255,255,255,.2);
+  color:#fff;font-size:1.4rem;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .3s;
+}
+#lightbox-prev:hover,#lightbox-next:hover{background:var(--saf)}
+#lightbox-prev{left:18px}
+#lightbox-next{right:18px}
+#lightbox-caption{
+  position:absolute;bottom:20px;left:50%;transform:translateX(-50%);
+  background:rgba(26,8,0,.8);color:rgba(255,240,220,.85);
+  padding:8px 20px;border-radius:30px;font-size:.78rem;
+  border:1px solid var(--bdr2);max-width:80vw;text-align:center;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FOOTER
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+footer{
+  background:var(--txt);color:rgba(255,240,220,.65);
+  padding:64px 0 0;position:relative;overflow:hidden;
+}
+footer::before{
+  content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);
+  width:600px;height:300px;
+  background:radial-gradient(ellipse,rgba(232,130,10,.06) 0%,transparent 70%);
+  pointer-events:none;
+}
+.footer-grid{
+  max-width:1280px;margin:0 auto;padding:0 32px;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;
+  margin-bottom:48px;
+}
+.f-brand p{font-size:.82rem;line-height:1.75;color:rgba(255,220,180,.5);margin-top:12px}
+.f-col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:700;color:var(--saf1);margin-bottom:14px}
+.f-col ul{list-style:none}
+.f-col ul li{margin-bottom:8px}
+.f-col ul a{font-size:.8rem;color:rgba(255,220,180,.5);transition:color .25s}
+.f-col ul a:hover{color:var(--saf1)}
+.f-bottom{
+  max-width:1280px;margin:0 auto;padding:20px 32px;
+  border-top:1px solid rgba(255,255,255,.07);
+  display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;
+}
+.f-sep{color:rgba(232,130,10,.35);letter-spacing:6px;margin-bottom:4px}
+.f-bottom p{font-size:.74rem;color:rgba(255,200,160,.45)}
+.logo-name-ft{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--saf1)}
+.logo-sub-ft{font-family:'Noto Serif Tamil',serif;font-size:.7rem;color:rgba(255,200,120,.45)}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:500px){.footer-grid{grid-template-columns:1fr;gap:28px}}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   SECTION: Booking Steps context
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.book-cta-band{
+  text-align:center;margin-top:52px;
+}
+.book-cta-ta{font-family:'Noto Serif Tamil',serif;color:var(--mar);font-size:.88rem;margin-bottom:14px}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━
+   DECORATIVE DIVIDER
+━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.wave-divider svg{display:block}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   COMPREHENSIVE RESPONSIVE IMPROVEMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+/* ── Safe area insets for notched devices ── */
+body { padding-bottom: env(safe-area-inset-bottom, 0px); }
+#sticky-book {
+  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+}
+
+/* ── Prevent text overflow everywhere ── */
+*, ::before, ::after { word-break: break-word; }
+.logo-name, .logo-sub { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 200px; }
+
+/* ── Header logo: compact on small screens ── */
+@media (max-width: 360px) {
+  .logo-name { font-size: .95rem; max-width: 150px; }
+  .logo-sub  { display: none; }
+  .hdr-inner { padding: 12px 14px; }
+}
+
+/* ── Hero: mobile-first centering & spacing ── */
+@media (max-width: 1000px) {
+  .hero-inner  { padding: 32px 20px 72px; gap: 28px; }
+  .hero-left   { text-align: center; }
+  .h-avail     { justify-content: center; }
+  .h-eyebrow-line { justify-content: center; }
+  .h-chips     { justify-content: center; }
+  .h-btns      { justify-content: center; }
+  .h-stats     { margin-bottom: 24px; }
+  .h-scroll-hint { bottom: 18px; }
+}
+
+/* Hero buttons: full-width stack on tiny screens */
+@media (max-width: 480px) {
+  .h-btns      { flex-direction: column; width: 100%; }
+  .h-btns .btn { width: 100%; justify-content: center; padding: 14px 20px; }
+  h1.h-title   { font-size: clamp(2.2rem, 10vw, 3.2rem); }
+}
+
+/* ── Reduce section vertical padding on mobile ── */
+@media (max-width: 768px) {
+  .sec           { padding: 64px 0; }
+  .sec-head      { margin-bottom: 40px; }
+  .sec-inner     { padding: 0 16px; }
+}
+@media (max-width: 480px) {
+  .sec           { padding: 48px 0; }
+  .sec-head      { margin-bottom: 32px; }
+  .sec-inner     { padding: 0 14px; }
+}
+
+/* ── Promise band: better mobile padding ── */
+@media (max-width: 768px) {
+  .promise-band  { padding: 36px 20px; }
+  .promise-text  { font-size: clamp(1.3rem, 5vw, 2rem); }
+  .promise-grid  { gap: 10px; }
+  .promise-item  { padding: 8px 14px; }
+}
+@media (max-width: 480px) {
+  .promise-band  { padding: 28px 14px; }
+  .promise-grid  { flex-direction: column; align-items: center; }
+  .promise-item  { width: 100%; justify-content: center; }
+}
+
+/* ── Stats band ── */
+@media (max-width: 480px) {
+  .stats-band    { padding: 40px 0; }
+  .stats-inner   { padding: 0 16px; }
+  .sstat         { padding: 0 16px; }
+  .sstat-n       { font-size: clamp(2rem, 8vw, 2.8rem); }
+}
+
+/* ── Menu grid: ensure min-width works on very small screens ── */
+@media (max-width: 360px) {
+  .menu-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .mcard-top   { height: 160px; }
+  .mcard-body  { padding: 14px; }
+}
+
+/* ── About section ── */
+@media (max-width: 900px) {
+  .about-text-side h2 { text-align: center; }
+  .about-ta            { text-align: center; }
+  .about-stars         { text-align: center; }
+  .about-districts     { text-align: center; }
+  .districts-wrap      { justify-content: center; }
+  .ams                 { max-width: 480px; margin: 0 auto; }
+  .about-btns-wrap     { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+}
+
+/* ── Testimonials: better single-col on mobile ── */
+@media (max-width: 560px) {
+  .tc              { padding: 18px; }
+  .tc-text         { padding-right: 12px; }
+  .tc-quote        { font-size: 3rem; }
+}
+
+/* ── Gallery bento ── */
+@media (max-width: 480px) {
+  .bento           { grid-template-columns: 1fr; gap: 10px; }
+  .b-item          { min-height: 130px; }
+}
+
+/* ── Steps ── */
+@media (max-width: 480px) {
+  .step-card       { padding: 22px 16px; }
+}
+
+/* ── Services ── */
+@media (max-width: 500px) {
+  .svc-card        { padding: 22px 16px; }
+}
+
+/* ── Contact / Form ── */
+@media (max-width: 768px) {
+  .contact-grid    { gap: 32px; }
+  .form-card       { padding: 24px 18px; }
+}
+@media (max-width: 480px) {
+  .form-card       { padding: 18px 14px; }
+  .c-call-cta      { flex-direction: column; text-align: center; padding: 16px; gap: 10px; }
+  .c-call-txt strong { font-size: 1.2rem; }
+  .c-item          { padding: 10px 12px; }
+}
+
+/* ── Sticky booking bar: vertical stack on small screens ── */
+@media (max-width: 540px) {
+  #sticky-book     { flex-wrap: wrap; gap: 8px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); }
+  #sticky-book p   { font-size: .68rem; }
+  #sticky-book strong { font-size: .82rem; }
+  .sticky-phone    { font-size: .9rem; flex: 1 1 auto; }
+  .sticky-book-btn { padding: 8px 14px; font-size: .72rem; }
+}
+@media (max-width: 380px) {
+  #sticky-book     { flex-direction: column; align-items: stretch; gap: 6px; }
+  .sticky-book-btn { text-align: center; }
+  .sticky-phone    { justify-content: center; }
+}
+
+/* ── FABs: lift higher to avoid sticky bar ── */
+.wa-fab   { bottom: 92px; }
+.call-fab { bottom: 28px; }
+
+/* When sticky bar is visible, nudge FABs up */
+body.sticky-active .wa-fab   { bottom: calc(92px + var(--sticky-h, 64px)); }
+body.sticky-active .call-fab { bottom: calc(28px + var(--sticky-h, 64px)); }
+
+/* ── Social proof toast: cap width on small screens ── */
+@media (max-width: 480px) {
+  #sp-toast { max-width: calc(100vw - 36px); left: 12px; padding: 10px 12px; gap: 8px; }
+  .sp-txt strong { font-size: .72rem; }
+  .sp-txt span   { font-size: .62rem; }
+}
+
+/* ── Toast: stack properly on mobile ── */
+@media (max-width: 480px) {
+  .toast { font-size: .76rem; padding: 10px 18px; white-space: normal; text-align: center; max-width: 80vw; }
+}
+
+/* ── Footer ── */
+@media (max-width: 768px) {
+  footer { padding: 48px 0 0; }
+  .footer-grid { padding: 0 20px; gap: 24px; margin-bottom: 32px; }
+  .f-bottom    { padding: 16px 20px; }
+  .f-bottom p  { font-size: .68rem; }
+}
+@media (max-width: 500px) {
+  .footer-grid { padding: 0 16px; }
+  .f-col h4    { margin-bottom: 10px; }
+  .f-col ul li { margin-bottom: 6px; }
+}
+
+/* ── Timeline: compact on mobile ── */
+@media (max-width: 600px) {
+  .timeline    { padding-left: 32px; }
+  .tl-dot      { left: -24px; }
+  .timeline::before { left: 12px; }
+  .tl-card     { padding: 16px 18px; }
+  .tl-title    { font-size: 1rem; }
+  .tl-desc     { font-size: .78rem; }
+}
+
+/* ── Scroll hint: hide on very small landscape ── */
+@media (max-height: 500px) {
+  .h-scroll-hint { display: none; }
+}
+
+/* ── Desktop: ensure max-width containers never overflow ── */
+@media (min-width: 1281px) {
+  .hdr-inner, .sec-inner, .footer-grid, .f-bottom, .stats-inner { padding-left: 40px; padding-right: 40px; }
+}
+
+/* ── Prevent horizontal scroll on all screen sizes ── */
+html, body { max-width: 100%; overflow-x: hidden; }
+section, .trust-strip, .stats-band, .promise-band, footer, header { overflow-x: hidden; }
+
+/* ── Hero stat grid: tighter on mobile ── */
+@media (max-width: 480px) {
+  .h-stats      { border-radius: var(--r-sm); }
+  .h-stat       { padding: 12px 8px; }
+  .h-stat-n     { font-size: 1.25rem; }
+  .h-stat-l     { font-size: .58rem; }
+}
+
+/* ── District pills wrap nicely ── */
+@media (max-width: 480px) {
+  .district-pill { padding: 4px 10px; font-size: .66rem; }
+}
+
+/* ── Chips wrap well ── */
+@media (max-width: 480px) {
+  .chip { padding: 5px 10px; font-size: .67rem; }
+}
+
+/* ── Booking band CTA ── */
+@media (max-width: 600px) {
+  .book-cta-band .h-btns { justify-content: center; }
+  .book-cta-band .btn    { flex: 1 1 140px; justify-content: center; }
+}
+
+/* ── General button sizing on small mobile ── */
+@media (max-width: 380px) {
+  .btn { padding: 12px 20px; font-size: .82rem; }
+}
+
+/* ── Smooth tap target sizes for mobile ── */
+@media (max-width: 900px) {
+  .mob-menu a { padding: 16px 0; font-size: 1.1rem; min-height: 48px; display: flex; align-items: center; }
+  .ham        { padding: 10px 8px; min-width: 44px; min-height: 44px; justify-content: center; }
+}
+
+/* ── Desktop hover effects only for pointer devices ── */
+@media (hover: none) {
+  .mcard:hover, .svc-card:hover, .tc:hover, .step-card:hover, .tl-card:hover { transform: none; box-shadow: none; }
+  .btn-red:hover, .btn-saf:hover { transform: none; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ── PRELOADER ── -->
+<div id="preloader">
+  <div class="pre-logo-ring">
+    <span style="font-size:2.2rem">🌸</span>
+  </div>
+  <div class="pre-brand">Sri Meenakshi Fruits Salad</div>
+  <div class="pre-ta">ஸ்ரீ மீனாட்சி ஃப்ரூட்ஸ் சாலட்</div>
+  <div class="pre-progress"><div class="pre-fill"></div></div>
+</div>
+
+<!-- ── LIGHTBOX ── -->
+<div id="lightbox">
+  <button id="lightbox-close">✕</button>
+  <button id="lightbox-prev">‹</button>
+  <img id="lightbox-img" src="" alt="Gallery Image" loading="lazy">
+  <button id="lightbox-next">›</button>
+  <div id="lightbox-caption"></div>
+</div>
+
+<!-- ── TOAST ── -->
+<div class="toast" id="toast">✅ Booking sent! We'll contact you soon.</div>
+
+<!-- ── SCROLL PROGRESS ── -->
+<div id="spbar"></div>
+
+<!-- ── SOCIAL PROOF TOAST ── -->
+<div id="sp-toast">
+  <div class="sp-av" id="sp-av">🎊</div>
+  <div class="sp-txt">
+    <strong id="sp-name">Rajan from Madurai</strong>
+    <span id="sp-msg">just booked Fruits Salad + Ice Cream</span>
+  </div>
+  <div class="sp-dot"></div>
+</div>
+
+<!-- ── STICKY BOOKING BAR ── -->
+<div id="sticky-book">
+  <div>
+    <strong>Book Sri Meenakshi for Your Event</strong>
+    <p>1500+ events served · ★ 5.0 rating · Pan South Tamil Nadu</p>
+  </div>
+  <div class="sticky-phone">📞 +91 99424 58024</div>
+  <a href="#contact" class="sticky-book-btn">Book Now →</a>
+  <span class="sticky-close" id="sticky-close-btn">✕</span>
+</div>
+
+<!-- ── FLOATING ACTIONS ── -->
+<a href="https://wa.me/919942458024?text=Hello%20Sri%20Meenakshi%20Fruits%20Salad!%20I%20want%20to%20book%20for%20my%20event." class="wa-fab" target="_blank">💬</a>
+<a href="tel:+919942458024" class="call-fab"><span>📞</span><span class="clbl">99424 58024</span></a>
+
+<!-- ── HEADER ── -->
+<header id="hdr">
+  <div class="hdr-inner">
+    <div class="logo-wrap" id="logo-wrap">
+      <div class="logo-mark">
+        <img src="logo.png" alt="Sri Meenakshi Fruits Salad Logo" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <div class="logo-name">Sri Meenakshi Fruits Salad</div>
+        <div class="logo-sub">ஸ்ரீ மீனாட்சி ஃப்ரூட்ஸ் சாலட் • Madurai • Since 2012</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#menu"         class="nl">Menu</a>
+      <a href="#about"        class="nl">About</a>
+      <a href="#journey"      class="nl">Journey</a>
+      <a href="#gallery"      class="nl">Gallery</a>
+      <a href="#services"     class="nl">Services</a>
+      <a href="#testimonials" class="nl">Reviews</a>
+      <a href="#contact"      class="nav-book">📞 Book Now</a>
+    </nav>
+    <div class="ham" id="ham"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mob">
+  <a href="#menu"         onclick="closeMob()">🍓 Menu</a>
+  <a href="#about"        onclick="closeMob()">ℹ️ About</a>
+  <a href="#journey"      onclick="closeMob()">🕰️ Journey</a>
+  <a href="#gallery"      onclick="closeMob()">🖼️ Gallery</a>
+  <a href="#services"     onclick="closeMob()">⭐ Services</a>
+  <a href="#testimonials" onclick="closeMob()">💬 Reviews</a>
+  <a href="#contact"      onclick="closeMob()">📞 Book Now</a>
+</div>
+
+<!-- ═══════════════════════
+     HERO
+═══════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-arc"></div>
+  <div class="hero-arc2"></div>
+  <div class="fx-item">🍓</div>
+  <div class="fx-item">🥭</div>
+  <div class="fx-item">🍇</div>
+  <div class="fx-item">🍦</div>
+  <div class="fx-item">🌿</div>
+  <div class="fx-item">🎈</div>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="h-avail"><div class="avail-dot"></div>Accepting Bookings for 2026–2027</div>
+      <div class="h-eyebrow-line">
+        <span></span>
+        <span></span>
+      </div>
+      <h1 class="h-title">
+        Sri Meenakshi<br>
+        <em>Fruits Salad</em>
+      </h1>
+      <p class="h-since">Madurai's Finest · Since 2012</p>
+      <p class="h-tamil">ஸ்ரீ மீனாட்சி ஃப்ரூட்ஸ் சாலட் — மதுரை சிறப்பு</p>
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:28px;line-height:1.6">✦ Crafting Joy at 1500+ Events Across South Tamil Nadu ✦</p>
+
+      <div class="h-stats">
+        <div class="h-stat">
+          <span class="h-stat-n">13+</span>
+          <span class="h-stat-l">Years of Service</span>
+        </div>
+        <div class="h-stat">
+          <span class="h-stat-n">1500+</span>
+          <span class="h-stat-l">Events Served</span>
+        </div>
+        <div class="h-stat">
+          <span class="h-stat-n">3L+</span>
+          <span class="h-stat-l">Happy Guests</span>
+        </div>
+        <div class="h-stat">
+          <span class="h-stat-n">★ 5.0</span>
+          <span class="h-stat-l">Guest Rating</span>
+        </div>
+      </div>
+
+      <div class="h-chips">
+        <div class="chip"> Fruit Salad</div>
+        <div class="chip"> Ice Cream</div>
+        <div class="chip"> Jigarthanda</div>
+        <div class="chip"> Sweet Beeda</div>
+        <div class="chip"> Popcorn</div>
+        <div class="chip"> Pachumuttai</div>
+        <div class="chip"> Printed Balloons</div>
+      </div>
+
+      <div class="h-btns">
+        <a href="#contact" class="btn btn-red">📞 Book Your Stall</a>
+        <a href="#menu"    class="btn btn-outline">Explore Menu</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-frame">
+        <div class="hero-frame-img">
+          <img src="fruit1.jpg" alt="Sri Meenakshi Fruits Salad - Fresh Fruit Display" loading="eager" onerror="this.style.display='none'">
+        </div>
+        <div class="hero-badge">
+          <span class="hb-num">★5.0</span>
+          <span class="hb-lbl">Rated<br>Best</span>
+        </div>
+        <div class="hero-chip-float">
+          <div class="hcf-ico">🏆</div>
+          <div class="hcf-txt">
+            <strong>1500+ Events</strong>
+            <span>Served Since 2012</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="h-scroll-hint">
+    <span>Scroll</span>
+    <div class="h-scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     TRUST STRIP
+═══════════════════════ -->
+<div class="trust-strip">
+  <div class="trust-track">
+    <div class="trust-item"><span>🌸</span> Since 2012</div>
+    <div class="trust-item"><span>🏆</span> 1500+ Events</div>
+    <div class="trust-item"><span>👥</span> 3 Lakh+ Guests</div>
+    <div class="trust-item"><span>⭐</span> 5.0 Rating</div>
+    <div class="trust-item"><span>🚗</span> Pan South Tamil Nadu</div>
+    <div class="trust-item"><span>🌿</span> 100% Fresh & Hygienic</div>
+    <div class="trust-item"><span>💰</span> Best Price Guaranteed</div>
+    <div class="trust-item"><span>📞</span> 24/7 Booking Support</div>
+    <div class="trust-item"><span>🌸</span> Since 2012</div>
+    <div class="trust-item"><span>🏆</span> 1500+ Events</div>
+    <div class="trust-item"><span>👥</span> 3 Lakh+ Guests</div>
+    <div class="trust-item"><span>⭐</span> 5.0 Rating</div>
+    <div class="trust-item"><span>🚗</span> Pan South Tamil Nadu</div>
+    <div class="trust-item"><span>🌿</span> 100% Fresh & Hygienic</div>
+    <div class="trust-item"><span>💰</span> Best Price Guaranteed</div>
+    <div class="trust-item"><span>📞</span> 24/7 Booking Support</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════
+     MENU
+═══════════════════════ -->
+<section class="sec" id="menu">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Our Specialties</div>
+      <h2 class="sec-title">எங்கள் <em>சிறப்பு உணவுகள்</em></h2>
+      <p class="sec-desc">Handcrafted fresh at every function — authentic South Tamil Nadu flavours served with love since 2012</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="mcard sr sd1">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#3d1000,#200800)">
+          <img src="fruit1.jpg" alt="Fresh Fruits Salad" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-red">Best Seller</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Fruits Salad</div>
+          <div class="mcard-tamil">பழ சாலட்</div>
+          <p class="mcard-desc">Fresh seasonal fruits with chilled cream, honey & our secret spice blend — every guest's absolute favourite since 2012.</p>
+          <div class="mcard-tags"><span class="tag"> Fresh</span><span class="tag"> Honey</span><span class="tag"> Chilled</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd2">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#0a200a,#041504)">
+          <img src="JuiceImg.jpg" alt="Fresh Milk Shake Varieties" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-green">Popular</span>
+        </div>
+        
+        <div class="mcard-body">
+          <div class="mcard-name">Fresh Juice</div>
+          <div class="mcard-tamil">இயற்கை பழச்சாறு</div>
+          <p class="mcard-desc"> Fresh Juices: Watermelon, Papaya, Apple, Pomegranate, Pineapple & More. Freshly blended at your event — always chilled & refreshing!</p>
+          <div class="mcard-tags"><span class="tag"> Ice Cold</span><span class="tag"> Creamy</span><span class="tag"> 4 Flavours</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd2">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#001535,#000e22)">
+          <img src="icecream.jpg" alt="Premium Ice Cream Varieties" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute">🍦</div>
+          <span class="mbadge mb-purple">Special</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Ice Cream</div>
+          <div class="mcard-tamil">ஐஸ்கிரீம்</div>
+          <p class="mcard-desc">Vanilla, Strawberry, Mango, Chocolate & seasonal flavours. Scooper & cups — kids and adults equally love it!</p>
+          <div class="mcard-tags"><span class="tag"> Multi Flavour</span><span class="tag"> Kids Love</span><span class="tag"> Cone & Cup</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd3">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#150a2a,#0a0518)">
+          <img src="jigarthanda.png" alt="Famous Jigarthanda Special" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-gold">Madurai Authentic </span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Jigarthanda</div>
+          <div class="mcard-tamil">ஜிகர்தண்டா — மதுரை ஸ்பெஷல்</div>
+          <p class="mcard-desc">The legendary Madurai original! Saraspareela root, badam milk, nannari syrup & ice cream — authentically prepared since 2012.</p>
+          <div class="mcard-tags"><span class="tag"> Cooling</span><span class="tag"> Authentic</span><span class="tag"> Madurai Original</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd1">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#122008,#091204)">
+          <img src="Beeda.webp" alt="Traditional Sweet Beeda Counter" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-green">Sweet</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Sweet Beeda</div>
+          <div class="mcard-tamil">ஸ்வீட் பீடா</div>
+          <p class="mcard-desc">Premium betel leaves with gulkand, coconut, fennel seeds & exotic mouth fresheners. The royal wedding tradition!</p>
+          <div class="mcard-tags"><span class="tag"> Royal</span><span class="tag"> Fresh Leaves</span><span class="tag"> Wedding Special</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd2">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#2e1e00,#1a1200)">
+          <img src="popcorn.webp" alt="Fresh Popcorn Counter" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-gold">Most Liked</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Popcorn</div>
+          <div class="mcard-tamil">பாப்கார்ன்</div>
+          <p class="mcard-desc">Freshly made caramel, masala & cheese popcorn — the crowd-pleaser at every event! Kids' most favourite stall item.</p>
+          <div class="mcard-tags"><span class="tag"> Fresh Made</span><span class="tag"> 3 Flavours</span><span class="tag"> Kids Fav</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd3">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#1a1200,#0f0a00)">
+          <img src="panhumuttai.jpg" alt="Pachumuttai Sweet Treats" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-red">Traditional</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Pachumuttai</div>
+          <div class="mcard-tamil">பச்சுமுட்டை</div>
+          <p class="mcard-desc">A uniquely South Tamil Nadu tradition — raw quail eggs seasoned with masala. Loved by elders & health-conscious guests!</p>
+          <div class="mcard-tags"><span class="tag"> Protein Rich</span><span class="tag"> Spiced</span><span class="tag"> Traditional</span></div>
+        </div>
+      </div>
+
+      <div class="mcard sr sd1">
+        <div class="mcard-top" style="background:linear-gradient(135deg,#1a0028,#10001a)">
+          <img src="printedballon.webp" alt="Custom Printed Balloons Decoration" loading="lazy" onerror="this.style.display='none'">
+          <div class="mcard-top-emoji" style="position:absolute"></div>
+          <span class="mbadge mb-purple">Personalized</span>
+        </div>
+        <div class="mcard-body">
+          <div class="mcard-name">Printed Balloons</div>
+          <div class="mcard-tamil">அச்சிட்ட பலூன்கள்</div>
+          <p class="mcard-desc">Personalised balloons printed with bride & groom's name or event theme — stunning photo backdrops for your celebration!</p>
+          <div class="mcard-tags"><span class="tag"> Custom Name</span><span class="tag"> Photo Ready</span><span class="tag"> All Colors</span></div>
+        </div>
+      </div>
+
+      
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     STATS BAND
+═══════════════════════ -->
+<div class="stats-band">
+  <div class="stats-inner">
+    <div class="sstat">
+      <span class="sstat-icon">📅</span>
+      <span class="sstat-n counter" data-t="13">13+</span>
+      <span class="sstat-l">Years of Service</span>
+    </div>
+    <div class="sstat">
+      <span class="sstat-icon">👥</span>
+      <span class="sstat-n counter" data-t="1500">1500+</span>
+      <span class="sstat-l">Events Served</span>
+    </div>
+    <div class="sstat">
+      <span class="sstat-icon">😊</span>
+      <span class="sstat-n">50L+</span>
+      <span class="sstat-l">Happy Guests</span>
+    </div>
+    <div class="sstat">
+      <span class="sstat-icon">📍</span>
+      <span class="sstat-n counter" data-t="9">9+</span>
+      <span class="sstat-l">Districts Covered</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════
+     ABOUT
+═══════════════════════ -->
+<section class="sec" id="about">
+  <div class="sec-inner">
+    <div class="about-grid">
+      <div class="about-img-side sr">
+        <div class="about-img-frame">
+          <img src="fruit1.jpg" alt="Sri Meenakshi Professional Team" loading="lazy" onerror="this.style.display='none'">
+        </div>
+        <div class="about-img-deco">
+          <div class="num">1500+</div>
+          <div class="lbl">Events<br>Served</div>
+        </div>
+        <div class="about-img-deco2">
+          <span>⭐</span>
+          <strong>★ 5.0 Rating</strong>
+          <em> 3 Lakh+ Happy Guests</em>
+        </div>
+      </div>
+
+      <div class="about-text-side sr sd2">
+        <div class="sec-eyebrow">About Us</div>
+        <h2>எங்களை பற்றி —<br><em>Our Story</em></h2>
+        <div class="about-ta">ஸ்ரீ மீனாட்சி ஃப்ரூட்ஸ் சாலட்</div>
+        <div class="about-stars">★★★★★</div>
+        <p class="about-text">
+          Sri Meenakshi Fruits Salad was born in Madurai in 2012 with one simple belief: every Tamil family's celebration deserves the finest, freshest refreshments served with genuine love and care. For over 13 years, we have been the most trusted name for marriage function stalls across South Tamil Nadu.
+        </p>
+        <p class="about-text">
+          From intimate engagements of 100 guests to grand weddings of 1500+ guests, we bring the same dedication, the same authentic Madurai flavours, and the same professional service every single time. Our secret? We treat every event as our own family's celebration.
+        </p>
+
+        <div class="about-features">
+          <div class="af-li">
+            <div class="af-icon">🌿</div>
+            <div>
+              <h5>100% Fresh Ingredients</h5>
+              <p>Sourced fresh every morning — no pre-made, no compromise, every single event.</p>
+            </div>
+          </div>
+          <div class="af-li">
+            <div class="af-icon">⏰</div>
+            <div>
+              <h5>2 Hours Early Setup</h5>
+              <p>Our team arrives 2 hours before your event — zero stress, full setup, always on time.</p>
+            </div>
+          </div>
+          <div class="af-li">
+            <div class="af-icon">✨</div>
+            <div>
+              <h5>Complete Cleanup Included</h5>
+              <p>We handle everything — setup to teardown. You enjoy, we manage every detail.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-districts">
+          <h5>Districts We Serve</h5>
+          <div class="districts-wrap">
+            <span class="district-pill">Madurai</span>
+            <span class="district-pill">Pudhukottai</span>
+            <span class="district-pill">Sivagangai</span>
+            <span class="district-pill">Dindigul</span>
+            <span class="district-pill">Theni</span>
+            <span class="district-pill">Virudhunagar</span>
+            <span class="district-pill">Ramanathapuram</span>
+            <span class="district-pill">Tirunelveli</span>
+            <span class="district-pill">Thoothukudi</span>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="tel:+919942458024" class="btn btn-red">📞 Call Us Now</a>
+          <a href="https://wa.me/919942458024" class="btn btn-outline" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     PROMISE BAND
+═══════════════════════ -->
+<div class="promise-band">
+  <div class="sec-eyebrow" style="margin-bottom:12px">Our Promise</div>
+  <div class="promise-text">We Treat Every Wedding as <em>Our Own Celebration</em></div>
+  <div class="promise-ta">ஒவ்வொரு திருமணத்தையும் எங்கள் சொந்த விழாவாக கருதுகிறோம்</div>
+  <div class="promise-grid">
+    <div class="promise-item"><span>🌿</span><span class="pi-en">Fresh Every Time<br><span class="pi-ta">எப்போதும் புதியது</span></span></div>
+    <div class="promise-item"><span>⏱️</span><span class="pi-en">Always On Time<br><span class="pi-ta">எப்போதும் சரியான நேரத்தில்</span></span></div>
+    <div class="promise-item"><span>💰</span><span class="pi-en">Best Price<br><span class="pi-ta">சிறந்த விலை</span></span></div>
+    <div class="promise-item"><span>✨</span><span class="pi-en">Professional Setup<br><span class="pi-ta">தொழில்முறை அமைப்பு</span></span></div>
+    <div class="promise-item"><span>❤️</span><span class="pi-en">Served with Love<br><span class="pi-ta">அன்புடன் பரிமாறுகிறோம்</span></span></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════
+     JOURNEY
+═══════════════════════ -->
+<section class="sec" id="journey">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Our Journey</div>
+      <h2 class="sec-title">எங்கள் <em>வரலாறு</em></h2>
+      <p class="sec-desc">From humble beginnings in 2012 to South Tamil Nadu's most trusted name — a story of passion and love for every celebration</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2012 — The Beginning</div>
+        <div class="tl-card">
+          <div class="tl-title">Starting with Fruits Salad in Madurai</div>
+          <p class="tl-desc">Sri Meenakshi Fruits Salad was founded in Madurai with just one item — our signature fruits salad. Served our first wedding with 200 guests. The love and appreciation received became our greatest motivation.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2014 — Growing the Menu</div>
+        <div class="tl-card">
+          <div class="tl-title">Ice Cream & Jigarthanda Added</div>
+          <p class="tl-desc">Responding to guests' demand, we introduced authentic Madurai Jigarthanda and multi-flavour Ice Cream. These became instant hits and remain our best-selling items to this day.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2016 — Expansion</div>
+        <div class="tl-card">
+          <div class="tl-title">Expanding Across South Tamil Nadu</div>
+          <p class="tl-desc">Our reputation crossed district boundaries. We began serving events in Dindigul, Virudhunagar, Theni and Sivaganga districts, earning the trust of hundreds of new families.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2018 — Complete Package</div>
+        <div class="tl-card">
+          <div class="tl-title">Full Stall Experience Launched</div>
+          <p class="tl-desc">Launched our complete package — Sweet Beeda counter, Popcorn station, Pachumuttai, and custom Printed Balloons. A full carnival experience at every wedding. Crossed 1000 events milestone!</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2020–21 — Resilience</div>
+        <div class="tl-card">
+          <div class="tl-title">Adapting Through Challenges</div>
+          <p class="tl-desc">Navigated the pandemic with strict hygiene protocols and smaller events. Introduced enhanced food safety measures that we follow to this day. Trusted by families even in difficult times.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024 — Pan South TN</div>
+        <div class="tl-card">
+          <div class="tl-title">1500+ Events Milestone!</div>
+          <p class="tl-desc">Reached the extraordinary milestone of 1500+ events served! Now serving all 9 South Tamil Nadu districts with the same quality, love, and authentic Madurai flavour we started with in 2012.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     GALLERY
+═══════════════════════ -->
+<section class="sec" id="gallery">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Our Work</div>
+      <h2 class="sec-title">கலர்ஃபுல் <em>தருணங்கள்</em></h2>
+      <p class="sec-desc">A glimpse of the joy and celebrations we've been proud to be a part of across South Tamil Nadu</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="bento">
+      <div class="b-item g-item" data-img="Signature_fruits.jpg" data-caption="Fresh Fruits Salad at Wedding">
+        <img src="Signature_fruits.jpg" alt="Fruits" width="100%" height="100%">
+        <div class="b-inner">
+          <div class="b-emoji">🍓</div>
+          <div class="b-label">பழ சாலட் — Fruits Salad</div>
+          <div class="b-sub">Our Signature Dish</div>
+        </div>
+      </div>
+      <div class="b-item g-item" data-img="jigarthanda.png" data-caption="Authentic Madurai Jigarthanda">
+        <img src="Signature_jigarthanda.jpg" alt="Jigarthanda" width="100%" height="100%">
+        <div class="b-inner">
+          <div class="b-emoji">🥤</div>
+          <div class="b-label">ஜிகர்தண்டா</div>
+          <div class="b-sub">Madurai Original</div>
+        </div>
+      </div>
+      <div class="b-item g-item" data-img="icecream.jpg" data-caption="Ice Cream Station">
+        <img src="Signature_Icecream.jpg" alt="Fruits" width="100%" height="100%">
+        <div class="b-inner">
+          <div class="b-emoji">🍦</div>
+          <div class="b-label">ஐஸ்கிரீம்</div>
+          <div class="b-sub">Multi Flavour</div>
+        </div>
+      </div>
+      <div class="b-item g-item" data-img="Beeda.webp" data-caption="Royal Sweet Beeda Counter">
+        <img src="Signature_SweetBeeda.jpg" alt="Fruits" width="100%" height="100%">
+        <div class="b-inner">
+          <div class="b-emoji">🌿</div>
+          <div class="b-label">ஸ்வீட் பீடா</div>
+          <div class="b-sub">Wedding Tradition</div>
+        </div>
+      </div>
+      <div class="b-item g-item" data-img="balloon.webp" data-caption="Personalized Printed Balloons">
+        <img src="Signature_ballon.jpg" alt="Fruits" width="100%" height="100%">
+        <div class="b-inner">
+          <div class="b-emoji">🎈</div>
+          <div class="b-label">அச்சிட்ட பலூன்கள்</div>
+          <div class="b-sub">Personalized</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-more sr">
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:16px">Want to see our full stall setups? Call us for an event demo!</p>
+      <a href="tel:+919942458024" class="btn btn-saf">📞 Call for Demo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     HOW TO BOOK
+═══════════════════════ -->
+<section class="sec" id="booking">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Easy Booking Process</div>
+      <h2 class="sec-title">எவ்வளவு <em>எளிது!</em></h2>
+      <p class="sec-desc">Booking Sri Meenakshi for your event is simple, fast and stress-free — just 4 easy steps</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card sr sd1">
+        <div class="step-num">1</div>
+        <span class="step-icon">📞</span>
+        <div class="step-title">Call or WhatsApp Us</div>
+        <div class="step-title-ta">அழைக்கவும் அல்லது WhatsApp செய்யவும்</div>
+        <p class="step-desc">Reach us anytime at <strong style="color:var(--saf)">+91 99424 58024</strong>. Tell us your event date, location, and expected guest count. We respond within minutes — 24/7.</p>
+      </div>
+      <div class="step-card sr sd2">
+        <div class="step-num">2</div>
+        <span class="step-icon">📦</span>
+        <div class="step-title">Choose Your Package</div>
+        <div class="step-title-ta">உங்கள் பேக்கேஜை தேர்ந்தெடுங்கள்</div>
+        <p class="step-desc">Select from our ready-made packages or mix and match items to create a fully custom stall. We guide you on the best combination for your event size and budget.</p>
+      </div>
+      <div class="step-card sr sd3">
+        <div class="step-num">3</div>
+        <span class="step-icon">✅</span>
+        <div class="step-title">Confirm Booking</div>
+        <div class="step-title-ta">உறுதிப்படுத்தல் செய்யுங்கள்</div>
+        <p class="step-desc">We lock in your event date, finalize details, and confirm your booking immediately. No advance payment worries — we keep things simple and transparent for every family.</p>
+      </div>
+      <div class="step-card sr sd4">
+        <div class="step-num">4</div>
+        <span class="step-icon">🚚✨</span>
+        <div class="step-title">We Arrive & Delight!</div>
+        <div class="step-title-ta">நாங்கள் வந்து சேவை செய்கிறோம்!</div>
+        <p class="step-desc">Our team arrives 2 hours early for full stall setup. We serve every guest with a smile from start to finish — and handle complete cleanup after your celebration ends.</p>
+      </div>
+    </div>
+
+    <div class="book-cta-band sr">
+      <p class="book-cta-ta">உங்கள் கனவு விழாவை நனவாக்குவோம் — இன்றே அழைக்கவும்!</p>
+      <a href="tel:+919942458024" class="btn btn-saf">📞 Start Booking — 99424 58024</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     WHY CHOOSE US
+═══════════════════════ -->
+<section class="sec" id="services">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Why Choose Us</div>
+      <h2 class="sec-title">எங்களை ஏன் <em>தேர்வு செய்யலாம்?</em></h2>
+      <p class="sec-desc">1500+ events of proven excellence — we make every celebration unforgettable</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-card sr sd1">
+        <div class="svc-icon-wrap"><img src="delicious.webp" alt="Authentic Taste Icon" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>Authentic Taste</h3>
+        <p>Traditional South Tamil Nadu recipes passed through generations. Genuine Madurai flavour in every single bite — never compromised in 13 years.</p>
+      </div>
+      <div class="svc-card sr sd2">
+        <div class="svc-icon-wrap"><img src="ontimedelivery.webp" alt="Pan Tamil Nadu Service" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>Pan South TN Service</h3>
+        <p>Madurai, Dindigul, Theni, Virudhunagar, Ramanathapuram, Tirunelveli, Thoothukudi, Sivaganga & all nearby districts.</p>
+      </div>
+      <div class="svc-card sr sd3">
+        <div class="svc-icon-wrap"><img src="chef.jpg" alt="Professional Chef Service" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>Professional Setup</h3>
+        <p>Our experienced team arrives 2 hours early. Complete stall setup, live counters, serving staff — no stress, no delays, every time.</p>
+      </div>
+      <div class="svc-card sr sd1">
+        <div class="svc-icon-wrap"><img src="hygine.jpg" alt="Hygiene Standards" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>100% Hygiene</h3>
+        <p>Fresh ingredients sourced daily. Strict hygiene protocols followed at every event. Clean preparation, clean service — always.</p>
+      </div>
+      <div class="svc-card sr sd2">
+        <div class="svc-icon-wrap"><img src="bestprice.jpg" alt="Best Price Guarantee" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>Best Price</h3>
+        <p>Transparent, affordable pricing with zero hidden charges. Custom packages for any event size and budget — from small engagements to grand weddings.</p>
+      </div>
+      <div class="svc-card sr sd3">
+        <div class="svc-icon-wrap"><img src="package.webp" alt="Complete Package Service" loading="lazy" onerror="this.style.display='none'"></div>
+        <h3>Complete Package</h3>
+        <p>One booking covers everything — stall, all equipment, trained staff, serving materials and thorough cleanup after your event ends.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     TESTIMONIALS
+═══════════════════════ -->
+<section class="sec" id="testimonials">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Happy Guests</div>
+      <h2 class="sec-title">வாடிக்கையாளர் <em>கருத்துக்கள்</em></h2>
+      <p class="sec-desc">Real words from real families across South Tamil Nadu — 13 years of smiles and satisfaction</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="tc-grid">
+      <div class="tc sr sd1">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"மிகவும் அருமையான சேவை! ஜிகர்தண்டா மற்றும் பழ சாலட் எல்லோருக்கும் மிகவும் பிடித்திருந்தது. Stall setup was stunning and team was incredibly professional!"</p>
+        <div class="tc-author">
+          <div class="tc-av">KM</div>
+          <div><div class="tc-name">Kavitha & Murugan Family</div><div class="tc-meta">Madurai · Wedding · 2023</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd2">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Sweet Beeda counter was the absolute highlight! Guests were queuing for more. The team handled everything from setup to cleanup flawlessly. Highly recommended!"</p>
+        <div class="tc-author">
+          <div class="tc-av">RP</div>
+          <div><div class="tc-name">Ramesh & Priya</div><div class="tc-meta">Dindigul · Reception · 2024</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd3">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Printed balloons with our names were so beautiful — all guests took photos! Popcorn & ice cream kept children happy all evening. செலவு குறைவு — சேவை சிறப்பு!"</p>
+        <div class="tc-author">
+          <div class="tc-av">SF</div>
+          <div><div class="tc-name">Selvaraj Family</div><div class="tc-meta">Virudhunagar · Engagement · 2022</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd1">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Booked for 4 weddings in our family since 2015. 10 years of the same outstanding quality! This is what you call real consistency and trust. Sri Meenakshi is our family's stall."</p>
+        <div class="tc-author">
+          <div class="tc-av">SK</div>
+          <div><div class="tc-name">Suresh Kumar Family</div><div class="tc-meta">Tirunelveli · 10 Year Customer</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd2">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"800 பேர் விருந்தினர்களுக்கு மிகவும் சிறப்பாக சேவை செய்தனர். Jigarthanda was a massive hit — everyone asked for seconds! Absolutely professional team."</p>
+        <div class="tc-author">
+          <div class="tc-av">ML</div>
+          <div><div class="tc-name">Murugesan & Lakshmi</div><div class="tc-meta">Madurai · Grand Wedding · 2024</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd3">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"They came all the way to Thoothukudi and still arrived on time! Pachumuttai was loved by our elderly guests. Professional service at perfect prices. 10/10!"</p>
+        <div class="tc-author">
+          <div class="tc-av">AD</div>
+          <div><div class="tc-name">Anand & Deepa</div><div class="tc-meta">Thoothukudi · Reception · 2023</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd1">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"2016 இல் எங்கள் திருமணம், 2024 இல் தங்கை திருமணம் — 8 வருடங்களாக தரம் குறையவே இல்லை! Real consistency and trust is what Sri Meenakshi delivers."</p>
+        <div class="tc-author">
+          <div class="tc-av">VK</div>
+          <div><div class="tc-name">Venkatesan Family</div><div class="tc-meta">Sivaganga · Loyal Customer · 2016–2024</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd2">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"1200 guests managed so efficiently — no waiting, no delays! Fruit salad & ice cream had non-stop demand all night. Absolutely the best value for money stall in South TN."</p>
+        <div class="tc-author">
+          <div class="tc-av">PT</div>
+          <div><div class="tc-name">Palanisamy Thevar</div><div class="tc-meta">Ramanathapuram · Grand Wedding · 2022</div></div>
+        </div>
+      </div>
+      <div class="tc sr sd3">
+        <div class="tc-quote">"</div>
+        <div class="tc-stars">★★★★★</div>
+        <p class="tc-text">"Our Chennai guests were completely amazed by the authentic Jigarthanda — they couldn't believe such quality at a wedding stall! மதுரை சுவை வாழ்க! Will always book Sri Meenakshi."</p>
+        <div class="tc-author">
+          <div class="tc-av">AM</div>
+          <div><div class="tc-name">Arumugam & Family</div><div class="tc-meta">Madurai · Wedding · 2024</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     CONTACT
+═══════════════════════ -->
+<section class="sec" id="contact">
+  <div class="sec-inner">
+    <div class="sec-head sr">
+      <div class="sec-eyebrow">Get In Touch</div>
+      <h2 class="sec-title">உங்கள் நிகழ்வை <em>பதிவு செய்யுங்கள்</em></h2>
+      <p class="sec-desc">Book our stall today — just like 1500+ events before yours, we'll make it unforgettable!</p>
+      <div class="gold-rule"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="c-left sr">
+        <h3>Contact Us</h3>
+        <div class="c-sub-ta">தொடர்பு கொள்ளுங்கள்</div>
+
+        <div class="c-item">
+          <div class="c-ico">📞</div>
+          <div class="c-info"><h4>Phone / WhatsApp</h4><p><a href="tel:+919942458024">+91 99424 58024</a></p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">📍</div>
+          <div class="c-info"><h4>Location</h4><p>Madurai, Tamil Nadu<br>Service: All South Tamil Nadu Districts</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">⏰</div>
+          <div class="c-info"><h4>Working Hours</h4><p>Every Day: 8:00 AM – 10:00 PM<br>Bookings: Available 24/7</p></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">📋</div>
+          <div class="c-info"><h4>Districts We Serve</h4><p>Madurai · Pudhukottai · Sivagangai · Dindigul · Theni · Virudhunagar · Ramanathapuram · Tirunelveli · Thoothukudi & All Nearby Districts</p></div>
+        </div>
+
+        <a href="tel:+919942458024" class="c-call-cta">
+          <div class="c-call-ico">📞</div>
+          <div class="c-call-txt">
+            <strong>+91 99424 58024</strong>
+            <span>Call Now to Book Your Event</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="sr sd2">
+        <div class="form-card">
+          <h3>📝 Book Your Event</h3>
+          <div class="form-2col">
+            <div class="fg"><label>Your Name</label><input type="text" id="fn" placeholder="Full name"/></div>
+            <div class="fg"><label>Phone Number</label><input type="tel" id="fp" placeholder="+91 XXXXX XXXXX"/></div>
+          </div>
+          <div class="form-2col">
+            <div class="fg">
+              <label>Event Type</label>
+              <select id="fe">
+                <option value="">Select event</option>
+                <option>திருமண விழா — Wedding</option>
+                <option>நிச்சயதார்த்தம் — Engagement</option>
+                <option>வரவேற்பு — Reception</option>
+                <option>பிறந்தநாள் — Birthday</option>
+                <option>Other Function</option>
+              </select>
+            </div>
+            <div class="fg"><label>Event Date</label><input type="date" id="fd"/></div>
+          </div>
+          <div class="fg"><label>Location / District</label><input type="text" id="fl" placeholder="City or district name"/></div>
+          <div class="fg">
+            <label>Package / Items</label>
+            <select id="fi">
+              <option value="">Choose your package</option>
+              <option>All Items — Full Package</option>
+              <option>Fruit Salad + Ice Cream</option>
+              <option>Jigarthanda Special</option>
+              <option>Sweet Beeda Counter</option>
+              <option>Custom Selection</option>
+            </select>
+          </div>
+          <div class="fg"><label>Additional Message</label><textarea id="fm" placeholder="Guest count, venue details, special requirements..."></textarea></div>
+          <button class="fsub" onclick="submitForm()">🎉 Book My Event — இப்போதே பதிவு செய்!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════
+     FOOTER
+═══════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="f-brand">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
+        <div style="width:40px;height:40px;border-radius:50%;background:rgba(232,130,10,.2);display:flex;align-items:center;justify-content:center;font-size:1.3rem">🌸</div>
+        <div>
+          <div class="logo-name-ft">Sri Meenakshi Fruits Salad</div>
+          <div class="logo-sub-ft">ஸ்ரீ மீனாட்சி ஃப்ரூட்ஸ் சாலட்</div>
+        </div>
+      </div>
+      <p>South Tamil Nadu's most trusted marriage function stall since 2012. Over 3 Lakh guests served with love, care, and authentic Madurai flavour.</p>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#journey">Our Journey</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Our Specialties</h4>
+      <ul>
+        <li><a href="#">🍓 Fruits Salad</a></li>
+        <li><a href="#">🍦 Ice Cream</a></li>
+        <li><a href="#">🥤 Madurai Jigarthanda</a></li>
+        <li><a href="#">🌿 Sweet Beeda</a></li>
+        <li><a href="#">🍿 Popcorn</a></li>
+        <li><a href="#">🥚 Pachumuttai</a></li>
+        <li><a href="#">🎈 Printed Balloons</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Districts Served</h4>
+      <ul>
+        <li><a href="#">Madurai</a></li>
+        <li><a href="#">Dindigul</a></li>
+        <li><a href="#">Theni</a></li>
+        <li><a href="#">Virudhunagar</a></li>
+        <li><a href="#">Tirunelveli</a></li>
+        <li><a href="#">Thoothukudi</a></li>
+        <li><a href="#">Ramanathapuram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <div class="f-sep">• • •</div>
+    <p>© 2025 Sri Meenakshi Fruits Salad &nbsp;|&nbsp; Madurai, Tamil Nadu &nbsp;|&nbsp; All Rights Reserved</p>
+    <p>Made with Love for South Tamil Nadu Marriages &nbsp;·&nbsp; Since 2012 &nbsp;·&nbsp; Phone: +91 99424 58024</p>
+  </div>
+</footer>
+
+<!-- ═══════════════════════
+     JAVASCRIPT
+═══════════════════════ -->
+<script>
+/* ── PRELOADER ── */
+window.addEventListener('load',()=>{
+  setTimeout(()=>document.getElementById('preloader').classList.add('done'),1800);
+});
+
+/* ── SCROLL PROGRESS ── */
+window.addEventListener('scroll',()=>{
+  const pct=window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;
+  document.getElementById('spbar').style.width=pct+'%';
+},{passive:true});
+
+/* ── HEADER SCROLL ── */
+const hdr=document.getElementById('hdr');
+let lastScroll=0;
+window.addEventListener('scroll',()=>{
+  const s=window.scrollY;
+  if(s>60){hdr.classList.add('up')}else{hdr.classList.remove('up')}
+  lastScroll=s;
+},{passive:true});
+
+/* ── HAMBURGER ── */
+const ham=document.getElementById('ham'),mob=document.getElementById('mob');
+let mobOpen=false;
+ham.addEventListener('click',()=>{
+  mobOpen=!mobOpen;mob.classList.toggle('open',mobOpen);
+  ham.style.transform=mobOpen?'rotate(90deg)':'';
+});
+function closeMob(){mobOpen=false;mob.classList.remove('open');ham.style.transform=''}
+
+/* ── LOGO CLICK ── */
+document.getElementById('logo-wrap').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+/* ── ACTIVE NAV ── */
+const secs=document.querySelectorAll('section[id]');
+const nls=document.querySelectorAll('.nl');
+let _nt=false;
+window.addEventListener('scroll',()=>{
+  if(!_nt){requestAnimationFrame(()=>{
+    let cur='';
+    secs.forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id});
+    nls.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+cur));
+    _nt=false;
+  });_nt=true;}
+},{passive:true});
+
+/* ── SCROLL REVEAL ── */
+const sro=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});
+},{threshold:.1});
+document.querySelectorAll('.sr').forEach(el=>sro.observe(el));
+
+/* ── TIMELINE REVEAL ── */
+const tlo=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});
+},{threshold:.2});
+document.querySelectorAll('.tl-item').forEach(el=>tlo.observe(el));
+
+/* ── COUNTER ANIMATION ── */
+function animCount(el,target,dur=1800){
+  let start=null;
+  const step=ts=>{
+    if(!start)start=ts;
+    const p=Math.min((ts-start)/dur,1);
+    const ease=p<.5?4*p*p*p:(p-1)*(2*p-2)*(2*p-2)+1;
+    el.textContent=Math.floor(ease*target).toLocaleString();
+    if(p<1)requestAnimationFrame(step);
+    else el.textContent=target.toLocaleString()+'+';
+  };
+  requestAnimationFrame(step);
+}
+const co=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      const t=parseInt(e.target.getAttribute('data-t'));
+      animCount(e.target,t,2200);
+      co.unobserve(e.target);
+    }
+  });
+},{threshold:.4});
+document.querySelectorAll('.counter').forEach(el=>co.observe(el));
+
+/* ── GALLERY LIGHTBOX ── */
+const lightbox=document.getElementById('lightbox');
+const lbImg=document.getElementById('lightbox-img');
+const lbCaption=document.getElementById('lightbox-caption');
+const galleryItems=document.querySelectorAll('.g-item');
+let lbIndex=0;
+function openLightbox(idx){
+  lbIndex=idx;
+  const item=galleryItems[idx];
+  lbImg.src=item.dataset.img||'';
+  lbCaption.textContent=item.dataset.caption||'';
+  lightbox.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLightbox(){lightbox.classList.remove('open');document.body.style.overflow=''}
+function lightboxNav(dir){lbIndex=(lbIndex+dir+galleryItems.length)%galleryItems.length;openLightbox(lbIndex)}
+galleryItems.forEach((item,i)=>item.addEventListener('click',()=>openLightbox(i)));
+document.getElementById('lightbox-close').addEventListener('click',closeLightbox);
+document.getElementById('lightbox-prev').addEventListener('click',()=>lightboxNav(-1));
+document.getElementById('lightbox-next').addEventListener('click',()=>lightboxNav(1));
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
+document.addEventListener('keydown',e=>{
+  if(!lightbox.classList.contains('open'))return;
+  if(e.key==='Escape')closeLightbox();
+  if(e.key==='ArrowLeft')lightboxNav(-1);
+  if(e.key==='ArrowRight')lightboxNav(1);
+});
+
+/* ── STICKY BOOKING BAR ── */
+const stickyBar=document.getElementById('sticky-book');
+let stickyDismissed=false;
+function updateStickyState(show){
+  stickyBar.classList.toggle('show',show);
+  document.body.classList.toggle('sticky-active',show);
+  if(show){
+    const h=stickyBar.getBoundingClientRect().height;
+    document.documentElement.style.setProperty('--sticky-h',h+'px');
+  }
+}
+window.addEventListener('scroll',()=>{
+  if(stickyDismissed)return;
+  updateStickyState(window.scrollY>600);
+},{passive:true});
+document.getElementById('sticky-close-btn').addEventListener('click',()=>{
+  stickyDismissed=true;updateStickyState(false);
+});
+
+/* ── SOCIAL PROOF TOAST ── */
+const spToast=document.getElementById('sp-toast');
+const spData=[
+  {av:'',name:'Rajan from Madurai',msg:'just booked Fruits Salad + Ice Cream'},
+  {av:'',name:'Priya from Dindigul',msg:'booked Full Package for her wedding'},
+  {av:'',name:'Karthik from Theni',msg:'booked Jigarthanda Special'},
+  {av:'',name:'Selvi from Virudhunagar',msg:'booked Sweet Beeda Counter'},
+  {av:'',name:'Murugan from Tirunelveli',msg:'booked for 800 guests'},
+];
+let spIdx=0;
+function showSpToast(){
+  const d=spData[spIdx%spData.length];
+  document.getElementById('sp-av').textContent=d.av;
+  document.getElementById('sp-name').textContent=d.name;
+  document.getElementById('sp-msg').textContent=d.msg;
+  spToast.classList.add('show');
+  setTimeout(()=>spToast.classList.remove('show'),4000);
+  spIdx++;
+}
+setTimeout(()=>{showSpToast();setInterval(showSpToast,8000)},6000);
+
+/* ── PHONE COPY ── */
+document.querySelectorAll('.c-info a[href^="tel"]').forEach(link=>{
+  link.addEventListener('click',async e=>{
+    e.preventDefault();
+    try{await navigator.clipboard.writeText('+919942458024');
+      const t=document.getElementById('toast');
+      t.textContent='Phone number copied!';
+      t.classList.add('on');
+      setTimeout(()=>{t.classList.remove('on');t.textContent='Booking sent! We\'ll contact you soon.'},2500);
+    }catch{window.location.href=link.href}
+  });
+});
+
+/* ── FORM ── */
+function submitForm(){
+  const n=document.getElementById('fn').value.trim();
+  const p=document.getElementById('fp').value.trim();
+  const ev=document.getElementById('fe').value;
+  const d=document.getElementById('fd').value;
+  if(!n||!p||!ev||!d){
+    alert('Please fill all required fields!\nதயவுசெய்து அனைத்து தகவல்களையும் நிரப்புங்கள்!');
+    return;
+  }
+  const msg=`Hello Sri Meenakshi Fruits Salad!\n\nName: ${n}\nPhone: ${p}\nEvent: ${ev}\nDate: ${d}\nLocation: ${document.getElementById('fl').value}\nPackage: ${document.getElementById('fi').value}\nMessage: ${document.getElementById('fm').value}`;
+  window.open(`https://wa.me/919942458024?text=${encodeURIComponent(msg)}`,'_blank');
+  const t=document.getElementById('toast');
+  t.classList.add('on');
+  setTimeout(()=>t.classList.remove('on'),4500);
+  ['fn','fp','fe','fd','fl','fi','fm'].forEach(id=>document.getElementById(id).value='');
+}
+
+/* ── TOUCH: swipe down to dismiss sticky ── */
+let touchStartY=0;
+document.addEventListener('touchstart',e=>{touchStartY=e.touches[0].clientY},{passive:true});
+document.addEventListener('touchend',e=>{
+  if(e.changedTouches[0].clientY-touchStartY>60&&stickyBar.classList.contains('show')){
+    stickyDismissed=true;stickyBar.classList.remove('show');
+  }
+},{passive:true});
+</script>
+</body>
+</html>
